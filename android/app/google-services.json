@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "20714754935",
+    "project_id": "first-app-z",
+    "storage_bucket": "first-app-z.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20714754935:android:dd72917584e6bd43620772",
+        "android_client_info": {
+          "package_name": "com.zaktaskapp.taskapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsdcdqyOLAh1Ed3SArtJ3FJxBbIsVQDoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
